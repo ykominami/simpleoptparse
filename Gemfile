@@ -7,7 +7,8 @@ source 'https://rubygems.org'
 # Specify your gem's dependencies in simpleoptparse.gemspec
 gemspec
 
-gem 'activesupport', '~> 7.1.6'
+# gem 'activesupport', ~> 7.2.3.1
+gem 'activesupport'
 gem 'bundler'
 gem 'rake'
 
